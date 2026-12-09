@@ -65,6 +65,13 @@ var Pages = Pages || {};
 		"shortname":"Реклама",
 		"preview":"img/mainpage/preview8.jpg",
 		"desc":"Печатная продукция и реклама на ТВ"
-	}
+	},
+		{
+		"page":"journals.html",
+		"name":"Журналы",
+		"shortname":"Журналы",
+		"preview":"img/mainpage/preview9.jpg",
+		"desc":"Журналы Денди"
+	},
 ]
 }).apply(Pages);
