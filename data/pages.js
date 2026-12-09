@@ -6,7 +6,7 @@ var Pages = Pages || {};
 	{
 		"page":"publicity.html",
 		"name":"История фирмы Dendy",
-		"shortname":"Пресса",
+		"shortname":"История",
 		"preview":"img/mainpage/preview0.jpg",
 		"desc":"Публикации в прессе"
 	},
