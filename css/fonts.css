@@ -1,0 +1,55 @@
+@font-face {
+  font-family: 'cooperblackcbt';
+  src: url('../fonts/cooperblackcbt/cooperblackcbt.eot');
+  src: url('../fonts/cooperblackcbt/cooperblackcbt.eot?#iefix') format('embedded-opentype'),
+      url('../fonts/cooperblackcbt/cooperblackcbt.woff') format('woff'),
+      url('../fonts/cooperblackcbt/cooperblackcbt.ttf') format('truetype'),
+      url('../fonts/cooperblackcbt/cooperblackcbt.svg#cooperblackcbt') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+/* PTSans */
+
+@font-face {
+  font-family: 'PTSans';
+  src: url('../fonts/ptsans/ptsansregular.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsans/ptsansregular.ttf') format('truetype');
+  font-weight: normal;
+  
+}
+
+@font-face {
+  font-family: 'PTSans';
+  src: url('../fonts/ptsans/ptsansbold.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsans/ptsansbold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'PTSans';
+  src: url('../fonts/ptsans/ptsansitalic.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsans/ptsansitalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+
+}
+
+@font-face {
+  font-family: 'PTSans';
+  src: url('../fonts/ptsans/ptsansbolditalic.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsans/ptsansbolditalic.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* PTSansCaption */
+
+@font-face {
+  font-family: 'PTSansCaption';
+  src: url('../fonts/ptsanscaption/ptsanscaptionregular.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsanscaption/ptsanscaptionregular.ttf') format('truetype');
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'PTSansCaption';
+  src: url('../fonts/ptsanscaption/ptsanscaptionbold.eot?#iefix') format('embedded-opentype'), url('../fonts/ptsanscaption/ptsanscaptionbold.ttf') format('truetype');
+  font-weight: bold;
+}

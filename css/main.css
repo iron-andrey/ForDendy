@@ -1,0 +1,453 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{
+  background-color: #ffffff;
+}
+a{
+  text-decoration: none;
+}
+#maincont{
+  position: relative;
+  left: 0px;
+  top: 0px;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1500px;
+  background-image: url("../img/paperback.jpg");
+  -webkit-box-shadow: inset 0px 0px 50px 2px rgba(111,92,80,0.1);
+  -moz-box-shadow: inset 0px 0px 50px 2px rgba(111,92,80,0.1);
+  box-shadow: inset 0px 0px 50px 2px rgba(111,92,80,0.1);
+}
+#innercont{
+  width: 85%;
+  min-width: 300px;
+  margin: 0 auto;
+  position: relative;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  font-size: 0;
+}
+.inlineblock{
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+}
+.divider0{
+  position: relative;
+  width: 100%;
+  height: 10px;
+  border-bottom: 1px #333333 solid;
+}
+.divider1{
+  position: relative;
+  width: 100%;
+  height:20px;
+  border-bottom: 4px #333333 solid;
+}
+.divider2{
+  position: relative;
+  width: 100%;
+  height: 3px;
+  border-bottom: 1px #333333 solid;
+  margin-bottom:0px;
+}
+.divider3{
+  position: relative;
+  width: 100%;
+  height: 0px;
+  border-bottom: 1px #333333 dotted;
+  margin-bottom:20px;
+}
+.divider4{
+  position: relative;
+  width: 100%;
+  height: 0px;
+  border-bottom: 1px #333333 dotted;
+  margin-bottom:20px;
+  max-width: 200px;
+}
+/*-----------------------------------------header---------------------------------------*/
+
+#header {
+  position: relative;
+}
+
+/*----------------------logo--------------------*/
+#header #logo{
+  top: 0px;
+  left: 0px;
+  width: 50%;
+  height: 100px;
+}
+
+#header #slon{
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  height: 100px;
+}
+#header #dendy{
+  position: absolute;
+  font-family: 'CooperBlackCBT';
+  font-size: 60px;
+  color: #ee0000;
+  top: 0px;
+  left: 90px;
+  line-height: 70%;
+}
+#header #subheader1{
+  position: absolute;
+  font-family: 'PTSansCaption';
+  font-weight: bold;
+  font-size: 12px;
+  color: #333333;
+  top: 65px;
+  left: 90px;
+  line-height: 100%;
+  letter-spacing: 5.5px;
+  white-space: nowrap;
+}
+#header #subheader2{
+  position: absolute;
+  font-family: 'PTSansCaption';
+  font-weight: bold;
+  font-size: 10px;
+  color: #333333;
+  top: 84px;
+  left: 90px;
+  line-height: 100%;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+#header #steepler{
+  padding-left: 6px;
+}
+
+
+/*----------------------headquote--------------------*/
+
+#header #headquote{
+  width: 50%;
+}
+#header #date{
+  font-family: 'PTSansCaption';
+  font-weight: bold;
+  font-size: 11px;
+  color: #333333;
+  top: 0px;
+  right: 0px;
+  line-height: 100%;
+  padding: 4px;
+  border-bottom: 1px #333333 dotted;
+  text-align: right;
+}
+#header .quote{
+  font-family: 'PTSans';
+  font-weight: bold;
+  font-style: italic;
+  font-size: 24px;
+  color: #333333;
+  line-height: 100%;
+  margin-top: 10px;
+  text-align: right;
+}
+#header .quoteauthor{
+  font-family: 'PTSans';
+  font-size: 12px;
+  color: #333333;
+  line-height: 130%;
+  width: 100%;
+  text-align: right;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 740px) {
+  #header #logo{
+    width: 100%;
+  }
+  #header #headquote{
+    width: 100%;
+    padding-top: 10px;
+    display: none;
+  }
+}
+
+
+/*-------------------------------------------------footer-----------------------------------------*/
+
+#footer{
+  position: relative;
+}
+#footer .credit{
+  font-family: 'PTSans';
+  font-size: 10px;
+  color: #333333;
+  line-height: 120%;
+  width: 100%;
+  text-align: right;
+  margin-top:10px;
+  letter-spacing: 1px;
+}
+
+#footer .tirage{
+  font-family: 'PTSans';
+  font-size: 12px;
+  color: #333333;
+  width: 100%;
+  text-align: right;
+  margin-top:5px;
+}
+/*-------------------menu-------------------------*/
+#menu{
+  position: relative;
+  width: 100%;
+  text-align: center;
+}
+.menuitem{
+  font-family: 'PTSansCaption';
+  font-size: 11px;
+  color: #333333;
+  position: relative;
+  display: inline-block;
+  padding: 0px 10px;
+  margin-top:10px;
+  margin-bottom:10px;
+  border-right: 1px #333333 dotted;
+  line-height: 100%;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+.menuitem.last{
+  border-right: 0px;
+}
+.menuitem:hover{
+  text-decoration: underline;
+}
+
+/*---------------------------------------default main page block-------------------------------------*/
+.default{
+  width: 100%;
+  padding: 5px;
+  cursor: pointer;
+}
+.innerdef{
+  width: 100%;
+  border: 1px #333333 dashed;
+  padding: 10px;
+}
+
+
+.default2{
+  padding: 5px;
+}
+
+@media screen and (min-width: 320px) {
+  .default{width: 100%;}
+  .default2{width: 100%;}
+}
+@media screen and (min-width: 660px) {
+  .default{width: 50%;}
+}
+@media screen and (min-width: 990px) {
+  .default{width: 33.33%;}
+  .default2{width: 66.66%;}
+}
+
+.previewpic{
+  position: relative;
+  width: 100%;
+  /* filter: url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\'><filter id=\'grayscale\'><feColorMatrix type=\'matrix\' values=\'0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0 0 0 1 0\'/></filter></svg>#grayscale"); Firefox 3.5+
+  filter: gray; IE6-9
+  -webkit-filter: grayscale(100%); Chrome 19+ & Safari 6+
+  transition: all 0.15s ease; */
+}
+/* .previewpic:hover{
+  filter: none;
+  -webkit-filter: grayscale(0%);
+} */
+
+h3.picheader{
+  font-family: 'CooperBlackCBT';
+  color: #ee0000;
+}
+.piclabel{
+  font-family: 'PTSans';
+  font-size: 14px;
+  color: #222222;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+
+
+/*----------------------common styles------------------------*/
+
+h1{
+  position: relative;
+  font-family: 'CooperBlackCBT';
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+h2{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 20px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+h3{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 15px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+a, p, ol{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 14px;
+  color: #111111;
+  margin-bottom: 10px;
+  line-height: 140%;
+}
+
+ol li{
+  margin-bottom: 10px;
+  list-style-position: inside;
+}
+
+
+.butt{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+.butt img{
+  position: absolute;
+  right: 0px;
+}
+ .blabel{
+  position: absolute;
+  top: 8px;
+  right: 50px;
+  font-family: 'PTSans';
+  font-size: 12px;
+  color: #333333;
+  line-height: 100%;
+  text-align: right;
+  /* background-color: #fafafa;
+  padding: 7px 12px;
+  -webkit-box-shadow: 1px 1px 1px 0px rgba(0,0,0,0.5);
+  -moz-box-shadow: 1px 1px 1px 0px rgba(0,0,0,0.5);
+  box-shadow: 1px 1px 1px 0px rgba(0,0,0,0.5); */
+
+} 
+
+#content{
+  position: relative;
+  width: 100%;
+  vertical-align: top;
+}
+
+#content .picture-block {
+  display: inline-block;
+}
+
+#content .picture-block img{
+  margin:  0px;
+  padding: 10px;
+  background-color: white;
+  box-sizing: content-box;
+  max-width: 97%;
+}
+
+#content .picture-block .picture-label {
+  font-weight: bold;
+  font-style: italic;
+  font-size: 16px;
+}
+
+#content ul {
+  font-family: 'PTSans';
+  font-size: 14px;
+  color: #111111;
+  margin-left: 30px;
+  margin-bottom: 20px;
+}
+
+#content .gallery {
+
+}
+
+#content .gallery .previewCont{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+#content .gallery .previewCont .preview{
+  height: 70px;
+  padding: 5px;
+  margin: 0px 5px 5px 0px;
+  cursor: pointer;
+  background-color: white;
+  border: 1px white solid;
+}
+
+#content .gallery .previewCont .activePreview {
+  border: 1px #333333 dotted;
+}
+
+#content .gallery .full-image{
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+#content .dotted {
+  border: 1px #333333 dashed;
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 10px;
+}
+
+#content .divider {
+  position: relative;
+  height: 30px;
+  width: 100%;
+}
+
+#content #content-left {
+  width: 30%;
+  display: inline-block;
+  vertical-align: top;
+}
+
+#content #content-right {
+  width: 70%;
+  display: inline-block;
+  vertical-align: top;
+}
+@media screen and (max-width: 800px) {
+  #content #content-left {
+    width: 100%;
+  }
+
+  #content #content-right {
+    width: 100%;
+  }
+}
+#content #content-left .leftitem {
+  cursor: pointer;
+  margin-left: 10px;
+}
+#content #content-left .leftitem:hover {
+  text-decoration: underline;
+}
+#content #content-left .active {
+  text-decoration: underline;
+}

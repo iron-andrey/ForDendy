@@ -1,0 +1,46 @@
+ 
+
+.galtitle{
+	position: relative;
+	width: 100%;
+	font-family: 'PTSans';
+	font-weight: bold;
+	font-size: 20px;
+	color: #111111;
+	padding-bottom: 20px;
+
+}
+.galdesc{
+	position: relative;
+	width: 100%;
+}
+.galimg{
+	position: relative;
+	width: 100%;
+	cursor: pointer;
+	border: 1px #999 solid;
+}
+.galcont{
+	position: relative;
+	width: 100%;
+}
+.galthumb{
+	position: relative;
+	display: inline-block;
+	vertical-align: top;
+	width: calc(100%/6);	
+	cursor: pointer;
+	padding-top: 5px;
+	padding-right: 5px;
+}
+
+.galthumb img{	
+	width: 100%;
+}
+
+.inactive{
+	border: 1px #999 solid;
+}
+.active{
+	border: 1px #ee0000 solid;
+}

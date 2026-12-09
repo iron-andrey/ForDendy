@@ -1,0 +1,177 @@
+/*----------------------publicity-----------------------*/
+
+#leftcol{
+  position: relative;
+  width: 49%;
+  display: inline-block;
+  vertical-align: top;
+}
+
+#leftcol1{
+  position: relative;
+  width: 49%;
+  display: inline-block;
+  vertical-align: top;
+  min-width: 120px;
+  padding-right: 10px;
+}
+#leftcol2{
+  position: relative;
+  width: 50%;
+  display: inline-block;
+  vertical-align: top;
+  min-width: 120px;
+  padding-right: 10px;
+}
+
+#rightcol{
+  position: relative;
+  width: 50%;
+  display: inline-block;
+  vertical-align: top;
+  border: 1px #333333 dashed;
+  padding: 20px 20px;
+  min-width: 100px;
+}
+
+.presspreview{
+  position: relative;
+  width: 100%;
+  display: inline-block;
+  vertical-align: top;
+  border: 1px #333333 dotted;
+  padding:10px;
+  cursor: pointer;
+  margin: 0px 10px 10px 0px;
+}
+.under{
+  position: absolute;
+  top: 26px;
+  left:10px;
+  visibility: hidden;
+}
+.articledate{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 14px;
+  font-weight: bold;
+  color: #666666;
+  margin-bottom: 5px;
+}
+.articletitle{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 18px;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 10px;
+}
+.issue{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 12px;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+
+.articledate2{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 14px;
+  font-weight: bold;
+  color: #666666;
+  margin-bottom: 5px;
+}
+.articletitle2{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 32px;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 10px;
+}
+.issue2{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 12px;
+  color: #333333;
+  margin-bottom: 5px;
+}
+.articleauthor{
+  position: relative;
+  font-family: 'PTSans';
+  font-size: 14px;
+  color: #333333;
+  display: block;
+}
+
+ @media screen and (max-width: 1050px) {
+  #leftcol1{
+    width: 100%;
+  }
+  #leftcol2{
+    width: 100%;
+  }
+  #leftcol{
+    width: 35%;
+  }
+  #rightcol{
+    width: 65%;
+
+  }
+}
+
+
+@media screen and (max-width: 580px) {
+  .articletitle{
+    font-size: 14px;
+    margin-bottom: 0px;
+  }
+  .articledate{
+    display: inline-block;
+    padding-right: 10px;
+  }
+  .issue{
+    display: inline-block;
+  }
+  #leftcol{
+    width: 100%;
+  }
+  #rightcol{
+    width: 100%;
+    border:none;
+  }
+  .presspreview{
+    border:none;
+    border-bottom:1px #333333 dotted;
+    margin: 0px;
+  }
+  #leftcol1{
+    padding-right: 0px;
+  }
+  #leftcol2{
+    padding-right: 0px;
+  }
+
+   .blabel{
+    display: none;
+   }
+   .square{
+    visibility: hidden;
+   }
+
+}
+#bNextArticle{
+  top: 20px;
+  right: 20px;
+}
+
+.square{
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 1px;
+  height: 9px;
+  border-left:1px #333333 dotted;
+}
