@@ -26,6 +26,8 @@ $(document).ready(function(){
 		{name: "consoles/classic_v3", count: 10},
 		{name: "consoles/secam", count: 4},
 		{name: "consoles/sega_md2_eur", count: 2},
+		{name: "consoles/Gameboy3", count: 1},
+		
 	];
 
 	for(var i = 0; i < consoles.length; i++) {
