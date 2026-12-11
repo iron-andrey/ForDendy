@@ -13,6 +13,8 @@ $(document).ready(function(){
 		{name: "artefacts/clock", count: 3},
 		{name: "artefacts/talon", count: 3},
 		{name: "artefacts/stickers", count: 4},
+		{name: "artefacts/check", count: 4},
+		
 
 	];
 
