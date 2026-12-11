@@ -15,7 +15,6 @@ $(document).ready(function(){
 		{name: "artefacts/stickers", count: 4},
 		{name: "artefacts/check", count: 4},
 		
-
 	];
 
 	for(var i = 0; i < artefacts.length; i++) {
