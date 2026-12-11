@@ -12,6 +12,8 @@ $(document).ready(function(){
 		{name: "artefacts/mosposyltorg", count: 2},
 		{name: "artefacts/clock", count: 3},
 		{name: "artefacts/talon", count: 3},
+		{name: "artefacts/stickers", count: 4},
+
 	];
 
 	for(var i = 0; i < artefacts.length; i++) {
