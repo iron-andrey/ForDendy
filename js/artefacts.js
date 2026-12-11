@@ -15,7 +15,7 @@ $(document).ready(function(){
 		{name: "artefacts/stickers", count: 4},
 		{name: "artefacts/check", count: 4},
 		{name: "artefacts/dubna", count: 1},
-		{name: "artefacts/consolebox", count: 1},
+		{name: "artefacts/consolebox", count: 2},
 		
 		
 	];
