@@ -1,6 +1,6 @@
 $(document).ready(function(){
 	var fakes = [
-		{name: "fakes/classic", count: 5},
+		{name: "fakes/classic", count: 6},
 		{name: "fakes/junior", count: 7},
 		{name: "fakes/junior2f", count: 8},
 		{name: "fakes/junior3", count: 9},
