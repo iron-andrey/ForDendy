@@ -6,7 +6,7 @@ $(document).ready(function(){
 		{name: "artefacts/calendar", count: 4},
 		{name: "artefacts/dkmanual", count: 5},
 		{name: "artefacts/Ad1", count: 4},
-		{name: "artefacts/box", count: 11},
+		{name: "artefacts/box", count: 12},
 		{name: "artefacts/paket", count: 2},
 		{name: "artefacts/cert", count: 2},
 		{name: "artefacts/mosposyltorg", count: 2},
