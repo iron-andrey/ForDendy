@@ -19,7 +19,7 @@ $(document).ready(function(){
 		{name: "consoles/SegaMD2", count: 5},
 		{name: "consoles/segaMD2_v3", count: 5},
 		{name: "consoles/SegaMD2_PAL", count: 6},
-		{name: "consoles/segaMD2_v4", count: 10},
+		{name: "consoles/segaMD2_v4", count: 11},
 		{name: "consoles/PanasonicFZ10", count: 5},
 		{name: "consoles/Gameboy2", count: 4},
 		{name: "consoles/Gameboy1", count: 2},
