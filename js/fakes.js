@@ -8,6 +8,7 @@ $(document).ready(function(){
 		{name: "fakes/zoga", count: 6},
 		{name: "fakes/classic2", count: 8},
 		{name: "fakes/eagle_v2", count: 3},
+		{name: "fakes/classic3", count: 3},
 	];
 
 	for(var i = 0; i < fakes.length; i++) {
